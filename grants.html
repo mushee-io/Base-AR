@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mushee Public Goods Hub — Funding</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+  <div class="ambient ambient-c"></div>
+  <div class="grid"></div>
+
+  <header class="topbar shell">
+    <a class="brand" href="index.html">
+      <div class="brand-logo-wrap">
+        <img src="mushee-logo.png" alt="Mushee logo" class="brand-logo" />
+      </div>
+      <div class="brand-copy">
+        <div class="brand-title">Mushee <span class="badge blush">Funding</span></div>
+        <div class="brand-sub">Premium discovery for public goods funding routes.</div>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a class="nav-link" href="index.html">Overview</a>
+      <a class="nav-link active" href="grants.html">Funding</a>
+      <a class="nav-link" href="index.html#commons">Commons</a>
+      <a class="nav-link" href="index.html#impact">Impact</a>
+    </nav>
+
+    <a class="cta" href="#results">Jump to results</a>
+  </header>
+
+  <main class="shell">
+    <section class="card">
+      <div class="funding-head">
+        <div>
+          <div class="hero-chips">
+            <span class="badge">Base</span>
+            <span class="badge">Public Goods</span>
+            <span class="badge">Search + filter</span>
+          </div>
+          <h2>Funding routes</h2>
+          <p class="subtle">A refined layer for discovering grants, pools, accelerators, and aligned ecosystem capital.</p>
+        </div>
+        <div class="funding-actions">
+          <button class="cta ghost" id="resetFilters">Reset</button>
+          <a class="cta" href="#results">Explore results</a>
+        </div>
+      </div>
+
+      <div class="filters glow-border">
+        <div class="chips">
+          <button class="filter-chip active" data-chip="all">All</button>
+          <button class="filter-chip" data-chip="web3">Web3</button>
+          <button class="filter-chip" data-chip="ai">AI</button>
+          <button class="filter-chip" data-chip="public goods">Public Goods</button>
+          <button class="filter-chip" data-chip="accelerators">Accelerators</button>
+        </div>
+
+        <div class="filter-grid">
+          <input id="searchInput" class="input" placeholder="Search by name, provider, or tags..." />
+          <select id="categoryFilter" class="input">
+            <option value="">All categories</option>
+            <option>Public Goods</option>
+            <option>Web3</option>
+            <option>AI</option>
+            <option>Accelerators</option>
+          </select>
+          <select id="regionFilter" class="input">
+            <option value="">All regions</option>
+            <option>Base</option>
+            <option>Global</option>
+            <option>UK</option>
+            <option>US</option>
+          </select>
+          <select id="sortFilter" class="input">
+            <option value="relevance">Sort: relevance</option>
+            <option value="amount">Sort: amount</option>
+            <option value="stage">Sort: stage</option>
+          </select>
+          <select id="stageFilter" class="input">
+            <option value="">All stages</option>
+            <option>Idea</option>
+            <option>MVP</option>
+            <option>Pilot-ready</option>
+            <option>Growth</option>
+          </select>
+          <select id="typeFilter" class="input">
+            <option value="">All funding types</option>
+            <option>Grant</option>
+            <option>Accelerator</option>
+            <option>Retroactive</option>
+            <option>Hybrid</option>
+          </select>
+          <div class="results-box">Showing <strong id="resultsCount">0</strong> results</div>
+        </div>
+      </div>
+
+      <section id="results" class="results-grid"></section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
